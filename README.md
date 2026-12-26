@@ -288,3 +288,12 @@ Star the repo if you find it useful!
 **Made for distributed systems architects, backend engineers, SREs, and open-source developers.**  
 
 Let's make global data infrastructure more resilient, low-latency, and open.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Geo-Distributed-Database&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Geo-Distributed-Database_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Geo-Distributed-Database_growth.svg">
+  </picture>
+</a>
