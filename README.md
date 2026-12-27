@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Geo-Distributed-Database/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Geo-Distributed-Database?style=flat-square&logo=github&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Geo-Distributed-Database/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Geo-Distributed-Database?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -60,7 +60,7 @@ The global distributed database market is estimated at **$14.7B–$17.9B in 2026
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[etcd](https://github.com/etcd-io/etcd)** <a href="https://github.com/etcd-io/etcd/stargazers"><img src="https://img.shields.io/github/stars/etcd-io/etcd?style=social&color=white" alt="etcd stars"></a>  
   CNCF graduated distributed, reliable key-value store using Raft consensus for strongly consistent configuration and metadata coordination across regions.
@@ -187,3 +187,12 @@ If you found this curated list helpful, please consider:
 
 **Made for distributed systems architects, backend engineers, SREs, and open-source developers.**  
 Let's make global data infrastructure more resilient, low-latency, and open. 🌐
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Geo-Distributed-Database&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Geo-Distributed-Database_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Geo-Distributed-Database_growth.svg">
+  </picture>
+</a>
